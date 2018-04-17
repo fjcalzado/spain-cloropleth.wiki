@@ -1,0 +1,9 @@
+- Map component. Follow React guidelines. Props and State. No class members without justification.
+- Typings, there are many of them missing.
+- Mock data. topojson simplify, why not do it once and forget? Load simplified topojson. 
+- Separation of concerns: React component | Container with state if needed and logic to fetch mock data or real api data and inject it to the component | API itself | Business layer with D3 functionality | D3 helpers to split business layers.
+- Styles. Refinement.
+- D3 indentation, very important to identify selections in a glimpse. It saves a lot of headaches.
+- Missing @types/topojson-client.
+- Check a better projection for Spain.
+- Create mappers for quick mapping of municipalites to colors. e.g: mapColor(code: number): color. Decide if we keep in d3 scope with d3.map() helper or just move to a native map / dictionary.
