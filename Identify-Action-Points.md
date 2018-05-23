@@ -7,3 +7,4 @@
 - Missing @types/topojson-client.
 - Check a better projection for Spain.
 - Create mappers for quick mapping of municipalites to colors. e.g: mapColor(code: number): color. Decide if we keep in d3 scope with d3.map() helper or just move to a native map / dictionary.
+- Review dependencies in package.json. Are all of them needed?
